@@ -1,0 +1,99 @@
+{
+  "original_exe": {
+    "path": "PBZTrainer-v1.11.16-win-x64.exe",
+    "size": 71040552,
+    "sha256": "c9e621394d90e41b3bf4885d636d6ade7a17cdf4585a7bdc8a77562d260ddc87"
+  },
+  "final_exe": {
+    "path": "PBZTrainer-v1.11.16-UE4SS-compat-v2-test.exe",
+    "size": 75777221,
+    "sha256": "3878d12c668e59b57758ca6c9e8cea66cc302432803a0c2d860cb5674befd8d7"
+  },
+  "size_increase": 4736669,
+  "bundle": {
+    "entries": 244,
+    "changed_payloads": [
+      "PBZTrainer.dll"
+    ],
+    "old_manifest_offset": 71026877,
+    "new_manifest_offset": 75763546,
+    "old_managed_offset": 9645056,
+    "new_managed_offset": 71026877,
+    "old_managed_compressed_size": 4736524,
+    "new_managed_compressed_size": 4736669
+  },
+  "managed_assembly": {
+    "old_size": 10569216,
+    "new_size": 10569216,
+    "embedded_module_offset": "0x105dd8",
+    "outside_embedded_module_identical": true
+  },
+  "native_module": {
+    "size": 9494528,
+    "actual_different_bytes": 464,
+    "covered_bytes": 492,
+    "changes": [
+      {
+        "name": "入口解析函数与邻接填充",
+        "file_offset": "0x328d0",
+        "rva": "0x334d0",
+        "section": ".text",
+        "span_bytes": 256,
+        "different_bytes": 235
+      },
+      {
+        "name": "入口解析函数的异常展开表项结束地址",
+        "file_offset": "0x8ee7e8",
+        "rva": "0x8f75e8",
+        "section": ".vmp0",
+        "span_bytes": 4,
+        "different_bytes": 1,
+        "before": "91 35 03 00",
+        "after": "cd 35 03 00"
+      },
+      {
+        "name": "PE 校验和",
+        "file_offset": "0x160",
+        "rva": "0x160",
+        "section": "PE headers",
+        "span_bytes": 4,
+        "different_bytes": 3,
+        "before": "00 00 00 00",
+        "after": "69 da 91 00"
+      },
+      {
+        "name": "原填充区中的两个适配函数和常量",
+        "file_offset": "0x2df4d0",
+        "rva": "0x2e00d0",
+        "section": ".text",
+        "span_bytes": 218,
+        "different_bytes": 218
+      },
+      {
+        "name": "备用安装调用点",
+        "file_offset": "0x2011aa",
+        "rva": "0x201daa",
+        "section": ".text",
+        "span_bytes": 5,
+        "different_bytes": 3,
+        "before": "e8 71 00 00 00",
+        "after": "e8 21 e3 0d 00"
+      },
+      {
+        "name": "跳板复制调用点",
+        "file_offset": "0x2012f9",
+        "rva": "0x201ef9",
+        "section": ".text",
+        "span_bytes": 5,
+        "different_bytes": 4,
+        "before": "e8 b1 28 e0 ff",
+        "after": "e8 51 e2 0d 00"
+      }
+    ],
+    "exception_directory_rva": "0x8f5f10"
+  },
+  "runtime_confirmation": {
+    "date": "2026-12-05",
+    "scope": "One user confirmed compatibility with the documented mod configuration; no per-feature coverage claimed."
+  }
+}

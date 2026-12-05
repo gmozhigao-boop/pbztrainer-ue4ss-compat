@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-05",
+  "tool_version": "0.1.0",
+  "portable_source_build": "PASS",
+  "generated_exe_equals_confirmed_compat_v2": true,
+  "generated_exe_sha256": "3878d12c668e59b57758ca6c9e8cea66cc302432803a0c2d860cb5674befd8d7",
+  "decoder_native_cases": 2378,
+  "installation_native_cases": 401,
+  "offline_native_tests": "PASS",
+  "runtime_feedback": "One user confirmed the documented mod configuration works; individual features were not exhaustively reported."
+}
